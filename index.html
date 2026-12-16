@@ -1,1147 +1,563 @@
 <!DOCTYPE html>
-<html lang="en" class="dark scroll-smooth">
+<html lang="en" class="dark">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Saleh Muamar — Full-Stack Developer (Next.js · TypeScript)</title>
-  <meta name="description" content="Saleh Muamar — Computer Science student and full-stack developer in Amman, Jordan. I build web apps with Next.js, React, TypeScript, Prisma, and Socket.io." />
-  <meta name="author" content="Saleh Muamar" />
-  <meta name="theme-color" content="#09090b" />
-  <link rel="canonical" href="https://salehmuamar.github.io/" />
+<meta charset="utf-8" />
+<noscript><style>[data-reveal]{opacity:1 !important;transform:none !important}</style></noscript>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Saleh Muamar — Full-Stack Developer (Next.js · TypeScript)</title>
+<meta name="description" content="Saleh Muamar — Computer Science student and full-stack developer in Amman, Jordan. I build web apps with Next.js, React, TypeScript and Prisma." />
+<meta name="author" content="Saleh Muamar" />
+<meta name="theme-color" content="#05060B" />
+<meta name="color-scheme" content="dark" />
+<link rel="canonical" href="https://salehmuamar.github.io/" />
 
-  <!-- OpenGraph / Twitter -->
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Saleh Muamar" />
-  <meta property="og:title" content="Saleh Muamar — Full-Stack Developer" />
-  <meta property="og:description" content="CS student and full-stack developer in Amman. Next.js · React · TypeScript · Prisma · Socket.io." />
-  <meta property="og:url" content="https://salehmuamar.github.io/" />
-  <meta property="og:image" content="https://salehmuamar.github.io/assets/img/og-image.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Saleh Muamar — Full-Stack Developer" />
-  <meta name="twitter:description" content="CS student and full-stack developer in Amman. Next.js · React · TypeScript · Prisma · Socket.io." />
-  <meta name="twitter:image" content="https://salehmuamar.github.io/assets/img/og-image.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Saleh Muamar" />
+<meta property="og:title" content="Saleh Muamar — Full-Stack Developer" />
+<meta property="og:description" content="CS student and full-stack developer in Amman. Next.js · React · TypeScript · Prisma · Socket.io." />
+<meta property="og:url" content="https://salehmuamar.github.io/" />
+<meta property="og:image" content="https://salehmuamar.github.io/assets/img/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Saleh Muamar — Full-Stack Developer portfolio" />
+<meta name="twitter:image" content="https://salehmuamar.github.io/assets/img/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Saleh Muamar — Full-Stack Developer" />
+<meta name="twitter:description" content="CS student and full-stack developer in Amman. Next.js · React · TypeScript · Prisma · Socket.io." />
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237C5CFF'/%3E%3Cstop offset='1' stop-color='%232DE2E6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2305060B'/%3E%3Cpath d='M17 45V19h6v26zm13 0V19h6l8 13V19h6v26h-6l-8-13v13z' fill='url(%23g)'/%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237C5CFF'/%3E%3Cstop offset='1' stop-color='%232DE2E6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2305060B'/%3E%3Cpath d='M17 45V19h6v26zm13 0V19h6l8 13V19h6v26h-6l-8-13v13z' fill='url(%23g)'/%3E%3C/svg%3E" />
 
-  <!-- JSON-LD Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Saleh Hisham Khalil Muamar",
-    "alternateName": "Saleh Muamar",
-    "jobTitle": "Full-Stack Developer",
-    "url": "https://salehmuamar.github.io/",
-    "email": "mailto:salehmuammr30@gmail.com",
-    "telephone": "+962780416659",
-    "address": { "@type": "PostalAddress", "addressLocality": "Amman", "addressCountry": "JO" },
-    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Jerash Private University" },
-    "knowsAbout": ["Next.js", "React", "TypeScript", "Prisma", "PostgreSQL", "Socket.io", "REST APIs", "Tailwind CSS", "Playwright"],
-    "sameAs": ["https://github.com/salehmuamar", "https://www.linkedin.com/in/saleh-muamar", "https://github.com/salehmuamar/taskly"]
-  }
-  </script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css?v=10" />
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <!-- Animation Libraries (GSAP + ScrollTrigger, VanillaTilt) -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js" defer></script>
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
-          },
-          colors: {
-            bg: '#09090b',
-            surface: '#111115',
-            border: 'rgba(255, 255, 255, 0.08)',
-          }
-        }
-      }
-    }
-  </script>
-
-  <style>
-    body {
-      background-color: #09090b;
-      color: #f4f4f5;
-      overflow-x: hidden;
-    }
-
-    /* Slow-Moving RGB Aurora Background Orbs */
-    .aurora-stage {
-      position: fixed;
-      inset: 0;
-      z-index: 0;
-      overflow: hidden;
-      pointer-events: none;
-      background-color: #09090b;
-    }
-    .aurora-orb {
-      position: absolute;
-      border-radius: 9999px;
-      filter: blur(115px);
-      opacity: 0.26;
-      will-change: transform;
-    }
-    .orb-1 {
-      width: 540px; height: 540px;
-      top: -14%; left: -8%;
-      background: radial-gradient(circle, rgba(99, 102, 241, 0.9), rgba(139, 92, 246, 0.25) 65%, transparent);
-      animation: drift1 24s ease-in-out infinite alternate;
-    }
-    .orb-2 {
-      width: 500px; height: 500px;
-      top: 10%; right: -10%;
-      background: radial-gradient(circle, rgba(20, 184, 166, 0.85), rgba(56, 189, 248, 0.25) 65%, transparent);
-      animation: drift2 29s ease-in-out infinite alternate;
-    }
-    .orb-3 {
-      width: 560px; height: 560px;
-      bottom: -20%; left: 26%;
-      background: radial-gradient(circle, rgba(236, 72, 153, 0.58), rgba(99, 102, 241, 0.25) 65%, transparent);
-      animation: drift3 34s ease-in-out infinite alternate;
-    }
-    .orb-4 {
-      width: 400px; height: 400px;
-      top: 46%; left: 54%;
-      background: radial-gradient(circle, rgba(56, 189, 248, 0.58), rgba(20, 184, 166, 0.22) 65%, transparent);
-      animation: drift4 27s ease-in-out infinite alternate;
-    }
-    .grid-overlay {
-      position: absolute;
-      inset: 0;
-      background-image:
-        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-      background-size: 56px 56px;
-      mask-image: radial-gradient(ellipse 80% 70% at 50% 25%, #000 30%, transparent 100%);
-      -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 25%, #000 30%, transparent 100%);
-    }
-
-    @keyframes drift1 {
-      0%   { transform: translate3d(0, 0, 0) scale(1); }
-      100% { transform: translate3d(95px, 75px, 0) scale(1.14); }
-    }
-    @keyframes drift2 {
-      0%   { transform: translate3d(0, 0, 0) scale(1); }
-      100% { transform: translate3d(-105px, 90px, 0) scale(1.12); }
-    }
-    @keyframes drift3 {
-      0%   { transform: translate3d(0, 0, 0) scale(1); }
-      100% { transform: translate3d(-85px, -85px, 0) scale(1.16); }
-    }
-    @keyframes drift4 {
-      0%   { transform: translate3d(0, 0, 0) scale(0.95); }
-      100% { transform: translate3d(75px, -70px, 0) scale(1.1); }
-    }
-
-    @keyframes floatY {
-      0%, 100% { transform: translateY(0px); }
-      50%      { transform: translateY(-7px); }
-    }
-    .float-slow { animation: floatY 5.5s ease-in-out infinite; }
-    .float-slow-delay { animation: floatY 6.5s ease-in-out 1.4s infinite; }
-
-    /* Enhanced Glassmorphism + RGB Spotlight Bento Card */
-    .bento-card {
-      position: relative;
-      background: linear-gradient(135deg, rgba(24, 24, 34, 0.62), rgba(14, 14, 22, 0.46));
-      backdrop-filter: blur(22px) saturate(155%);
-      -webkit-backdrop-filter: blur(22px) saturate(155%);
-      border: 1px solid rgba(255, 255, 255, 0.09);
-      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.10), 0 20px 50px -15px rgba(0, 0, 0, 0.65);
-      border-radius: 1rem;
-      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
-    }
-    .bento-card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      padding: 1px;
-      background: radial-gradient(
-        480px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
-        rgba(45, 212, 191, 0.55),
-        rgba(99, 102, 241, 0.35) 35%,
-        rgba(236, 72, 153, 0.25) 60%,
-        transparent 78%
-      );
-      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-      -webkit-mask-composite: xor;
-      mask-composite: exclude;
-      pointer-events: none;
-      opacity: 0;
-      transition: opacity 0.3s ease;
-    }
-    .bento-card:hover::before {
-      opacity: 1;
-    }
-    .bento-card:hover {
-      transform: translateY(-2px);
-      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.15), 0 24px 60px -15px rgba(20, 184, 166, 0.14);
-    }
-
-    /* Marquee Animation */
-    @keyframes marquee {
-      0% { transform: translateX(0%); }
-      100% { transform: translateX(-50%); }
-    }
-    .animate-marquee {
-      display: flex;
-      width: max-content;
-      animation: marquee 30s linear infinite;
-    }
-    .animate-marquee:hover {
-      animation-play-state: paused;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .animate-marquee, .aurora-orb, .float-slow, .float-slow-delay { animation: none !important; }
-      .bento-card { transition: none; }
-    }
-  </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Saleh Hisham Khalil Muamar",
+  "alternateName": "Saleh Muamar",
+  "jobTitle": "Full-Stack Developer",
+  "url": "https://salehmuamar.github.io/",
+  "email": "mailto:salehmuammr30@gmail.com",
+  "telephone": "+962780416659",
+  "address": { "@type": "PostalAddress", "addressLocality": "Amman", "addressCountry": "JO" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Jerash Private University" },
+  "knowsAbout": ["Next.js", "React", "TypeScript", "Prisma", "PostgreSQL", "Socket.io", "REST APIs", "Tailwind CSS"],
+  "sameAs": ["https://github.com/salehmuamar", "https://www.linkedin.com/in/saleh-muamar", "https://github.com/salehmuamar/taskly"]
+}
+</script>
 </head>
-<body class="antialiased selection:bg-teal-500/30 selection:text-teal-200 bg-[#09090b] relative" id="top">
 
-  <!-- Animated RGB Aurora + Particle Background -->
-  <div class="aurora-stage" aria-hidden="true">
-    <div class="aurora-orb orb-1"></div>
-    <div class="aurora-orb orb-2"></div>
-    <div class="aurora-orb orb-3"></div>
-    <div class="aurora-orb orb-4"></div>
-    <div class="grid-overlay"></div>
-    <canvas id="bg-particles" class="absolute inset-0 w-full h-full opacity-55"></canvas>
-  </div>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+<div class="spotlight" aria-hidden="true"></div>
 
-  <!-- Top RGB Scroll Progress Bar -->
-  <div class="fixed top-0 left-0 right-0 h-[2px] z-50 bg-transparent pointer-events-none">
-    <div id="scroll-progress" class="h-full w-0 bg-gradient-to-r from-indigo-500 via-teal-400 to-pink-500 shadow-[0_0_10px_rgba(45,212,191,0.65)]"></div>
-  </div>
+<!-- ══════════════ HEADER ══════════════ -->
+<header class="site-header" id="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Saleh Muamar — back to top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><rect x="1.2" y="1.2" width="29.6" height="29.6" rx="9" stroke="url(#bm)" stroke-width="1.5" opacity=".55"/><text x="16" y="21.4" text-anchor="middle" font-family="Space Grotesk, Inter, sans-serif" font-size="11.5" font-weight="600" letter-spacing="-.4" fill="url(#bm)">SM</text><defs><linearGradient id="bm" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#7C5CFF"/><stop offset="1" stop-color="#2DE2E6"/></linearGradient></defs></svg>
+      </span>
+      <span class="brand-text">salehmuamar</span>
+    </a>
 
-  <!-- Toast Notification -->
-  <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
-    <div class="flex items-center gap-2.5 px-4 py-3 rounded-xl bg-zinc-900/90 border border-teal-500/30 text-sm text-zinc-100 shadow-2xl backdrop-blur-xl">
-      <span class="w-2 h-2 rounded-full bg-teal-400 animate-pulse"></span>
-      <span id="toast-msg">Copied to clipboard</span>
-    </div>
-  </div>
+    <nav class="nav" aria-label="Primary">
+      <span class="nav-pill" id="navPill" aria-hidden="true"></span>
+      <a href="#work" data-nav>Work</a>
+      <a href="#stack" data-nav>Stack</a>
+      <a href="#experience" data-nav>Process</a>
+      <a href="#about" data-nav>About</a>
+      <a href="#contact" data-nav>Contact</a>
+    </nav>
 
-  <!-- Sticky Top Navbar -->
-  <header class="sticky top-0 z-40 border-b border-white/[0.08] bg-[#09090b]/60 backdrop-blur-2xl">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <!-- Brand -->
-      <a href="#top" class="flex items-center gap-2.5 group">
-        <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-500 via-teal-400 to-pink-500 flex items-center justify-center text-zinc-950 font-bold font-mono text-sm shadow-lg shadow-teal-500/15">
-          SM
-        </div>
-        <span class="font-semibold tracking-tight text-zinc-100 group-hover:text-teal-300 transition-colors">salehmuamar</span>
+    <div class="header-actions">
+      <button class="kbd-btn" id="paletteBtn" type="button" aria-label="Open command palette">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+        <kbd>K</kbd>
+      </button>
+      <a class="btn btn-primary btn-sm hide-sm" href="#contact">
+        Let's talk
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
-
-      <!-- Center Nav Links -->
-      <nav aria-label="Primary" class="hidden md:flex items-center gap-1 p-1 rounded-full bg-white/[0.04] backdrop-blur-md border border-white/[0.08] text-xs font-medium text-zinc-400">
-        <a href="#work" class="px-3.5 py-1.5 rounded-full hover:text-white hover:bg-white/[0.08] transition">Work</a>
-        <a href="#stack" class="px-3.5 py-1.5 rounded-full hover:text-white hover:bg-white/[0.08] transition">Stack</a>
-        <a href="#workflow" class="px-3.5 py-1.5 rounded-full hover:text-white hover:bg-white/[0.08] transition">Process</a>
-        <a href="#about" class="px-3.5 py-1.5 rounded-full hover:text-white hover:bg-white/[0.08] transition">About</a>
-        <a href="#contact" class="px-3.5 py-1.5 rounded-full hover:text-white hover:bg-white/[0.08] transition">Contact</a>
-      </nav>
-
-      <!-- Right Quick Actions -->
-      <div class="flex items-center gap-2">
-        <button onclick="openPalette()" type="button" aria-label="Open command palette"
-           class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-mono text-zinc-400 hover:text-white bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.08] backdrop-blur-md transition">
-          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
-          <kbd class="text-[10px] text-zinc-500">⌘K</kbd>
-        </button>
-        <a href="https://github.com/salehmuamar" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
-           class="p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-white/[0.06] border border-transparent hover:border-white/[0.08] transition">
-          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-        </a>
-        <a href="https://www.linkedin.com/in/saleh-muamar" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
-           class="p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-white/[0.06] border border-transparent hover:border-white/[0.08] transition">
-          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-        </a>
-        <a href="#contact" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white text-zinc-950 hover:bg-zinc-200 transition">
-          Let's talk
-        </a>
-      </div>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
     </div>
-  </header>
+  </div>
+</header>
 
-  <main class="relative z-10">
-    <!-- HERO SECTION -->
-    <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-20">
-      <div class="grid lg:grid-cols-12 gap-10 items-center">
-        <!-- Left Column -->
-        <div class="lg:col-span-7 space-y-6 hero-stagger">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/10 backdrop-blur-md border border-teal-500/25 text-xs font-mono text-teal-300">
-            <span class="w-2 h-2 rounded-full bg-teal-400 animate-ping"></span>
-            <span>Open to junior roles • Amman, Jordan (UTC+3)</span>
-          </div>
+<!-- ══════════════ MOBILE MENU ══════════════ -->
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <nav aria-label="Mobile">
+    <a href="#work"><span class="mm-index">01</span> Work</a>
+    <a href="#stack"><span class="mm-index">02</span> Stack</a>
+    <a href="#experience"><span class="mm-index">03</span> Process</a>
+    <a href="#about"><span class="mm-index">04</span> About</a>
+    <a href="#contact"><span class="mm-index">05</span> Contact</a>
+  </nav>
+  <div class="mm-footer">
+    <a href="mailto:salehmuammr30@gmail.com">salehmuammr30@gmail.com</a>
+    <div class="mm-socials">
+      <a href="https://wa.me/962780416659" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WhatsApp</a>
+      <a href="https://www.linkedin.com/in/saleh-muamar" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+      <a href="https://github.com/salehmuamar" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+    </div>
+  </div>
+</div>
 
-          <div>
-            <h1 class="text-5xl sm:text-6xl font-extrabold tracking-tight text-white leading-[1.08]">
-              Saleh <br class="hidden sm:block" />Muamar
-            </h1>
-            <p class="mt-3 text-lg sm:text-xl font-medium text-zinc-300">
-              Full-Stack Developer — <span id="rotating-role" class="text-teal-400 font-mono transition-opacity duration-300">Next.js apps</span>
-            </p>
-          </div>
+<main id="main">
+  <span id="top"></span>
 
-          <p class="text-zinc-400 text-base leading-relaxed max-w-xl">
-            Computer Science student at <span class="text-zinc-200 font-medium">Jerash Private University</span> (GPA 80%, Very Good) building full-stack web apps with <span class="text-zinc-200 font-medium">Next.js</span>, <span class="text-zinc-200 font-medium">TypeScript</span>, and <span class="text-zinc-200 font-medium">Prisma</span> — real-time features with <span class="text-zinc-200 font-medium">Socket.io</span> and a focus on clean, tested code.
-          </p>
+  <!-- ══════════════ HERO ══════════════ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="grid-plane"></div>
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="hero-noise"></div>
+      <div class="hero-fade"></div>
+    </div>
 
-          <!-- Primary CTAs -->
-          <div class="flex flex-wrap items-center gap-3 pt-1">
-            <a href="#work" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-zinc-950 font-semibold text-sm hover:bg-zinc-200 transition shadow-lg shadow-white/5">
-              <span>View selected work</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-            </a>
-            <button onclick="copyEmail()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/[0.05] hover:bg-white/[0.09] backdrop-blur-md border border-white/[0.12] text-zinc-200 font-medium text-sm transition">
-              <span>salehmuammr30@gmail.com</span>
-              <span class="text-xs font-mono text-teal-400">[copy]</span>
-            </button>
-          </div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="status-pill" data-reveal>
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Open to junior roles
+          <span class="status-sep" aria-hidden="true">/</span>
+          <span class="status-loc">Amman, Jordan</span>
+        </p>
 
-          <!-- Authentic Metrics Strip -->
-          <div class="pt-6 border-t border-white/[0.08] grid grid-cols-3 gap-4 max-w-lg">
-            <div>
-              <div class="text-2xl font-bold font-mono text-white">80%</div>
-              <div class="text-xs text-zinc-400 mt-0.5">CS GPA (Very Good)</div>
-            </div>
-            <div>
-              <div class="text-2xl font-bold font-mono text-teal-400">4 Views</div>
-              <div class="text-xs text-zinc-400 mt-0.5">Kanban · Gantt · Cal · List</div>
-            </div>
-            <div>
-              <div class="text-2xl font-bold font-mono text-indigo-400">3 Certs</div>
-              <div class="text-xs text-zinc-400 mt-0.5">TCM · Cisco · NCSC</div>
-            </div>
-          </div>
+        <h1 class="hero-title" id="heroTitle" data-reveal style="--d:60ms">
+          <span class="title-name">Saleh Muamar</span>
+        </h1>
+
+        <p class="hero-role" data-reveal style="--d:120ms">
+          <span class="role-static">Full-Stack Developer</span>
+          <span class="role-slash" aria-hidden="true">—</span>
+          <span class="role-rotate" aria-hidden="true">
+            <span class="role-words" id="roleWords">
+              <span>Next.js apps</span>
+              <span>real-time tasks</span>
+              <span>typed end to end</span>
+              <span>tested flows</span>
+              <span>Next.js apps</span>
+            </span>
+          </span>
+        </p>
+
+        <p class="hero-lead" data-reveal style="--d:180ms">
+          Computer Science student at <strong>Jerash Private University</strong> (GPA 80%, Very Good)
+          building full-stack web apps with <strong>Next.js</strong>, <strong>TypeScript</strong>
+          and <strong>Prisma</strong> — real-time features with <strong>Socket.io</strong> and a focus on clean, tested code.
+        </p>
+
+        <div class="hero-cta" data-reveal style="--d:240ms">
+          <a class="btn btn-primary magnetic" href="#work">
+            View selected work
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost magnetic" href="#contact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+            Start a conversation
+          </a>
         </div>
 
-        <!-- Right Column: Authenticated Socket.io Code Card + Floating Glass Chips -->
-        <div class="lg:col-span-5 relative hero-stagger">
-          <div class="bento-card p-5 font-mono text-xs shadow-2xl tilt-card" data-tilt data-tilt-max="6" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.14">
-            <div class="flex items-center justify-between pb-3 mb-3 border-b border-white/[0.07]">
-              <div class="flex items-center gap-1.5">
-                <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
-                <span class="w-2.5 h-2.5 rounded-full bg-amber-500/80"></span>
-                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
-                <span class="ml-2 text-zinc-500">server.ts</span>
-              </div>
-              <span class="px-2 py-0.5 rounded bg-teal-500/10 text-teal-300 text-[10px]">Socket.io</span>
-            </div>
-            <pre class="text-zinc-300 leading-relaxed overflow-x-auto"><code><span class="text-indigo-400">io</span>.<span class="text-teal-300">use</span>(<span class="text-indigo-400">async</span> (socket, next) =&gt; {
-  <span class="text-indigo-400">const</span> token = <span class="text-indigo-400">await</span> getToken({
+        <dl class="hero-stats" data-reveal style="--d:300ms">
+          <div><dt>GPA</dt><dd><span data-count="80">80</span><span class="plus">%</span></dd></div>
+          <div><dt>Task views</dt><dd><span data-count="4">4</span></dd></div>
+          <div><dt>Certifications</dt><dd><span data-count="3">3</span></dd></div>
+        </dl>
+      </div>
+
+      <!-- Code panel -->
+      <div class="hero-visual" data-reveal style="--d:200ms">
+        <div class="code-card tilt">
+          <div class="code-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="code-file">server.ts</span>
+            <span class="code-badge">Socket.io</span>
+          </div>
+          <pre class="code-body" aria-label="Authenticated Socket.io room handling code sample"><code><span class="c-cls">io</span>.<span class="c-fn">use</span>(<span class="c-key">async</span> (socket, next) =&gt; {
+  <span class="c-key">const</span> token = <span class="c-key">await</span> getToken({
     req: { headers: socket.handshake.headers },
     secret: process.env.NEXTAUTH_SECRET,
   });
-  <span class="text-indigo-400">if</span> (!token?.id) <span class="text-indigo-400">return</span> next(<span class="text-indigo-400">new</span> Error(<span class="text-emerald-400">'Unauthorized'</span>));
+  <span class="c-key">if</span> (!token?.id) <span class="c-key">return</span> next(<span class="c-key">new</span> Error(<span class="c-str">'Unauthorized'</span>));
   socket.data.userId = token.id;
   next();
 });
 
-socket.<span class="text-teal-300">on</span>(<span class="text-emerald-400">'join:project'</span>, <span class="text-indigo-400">async</span> (id, ack) =&gt; {
-  <span class="text-indigo-400">const</span> ok = <span class="text-indigo-400">await</span> canAccessProject(socket.data.userId, id);
-  <span class="text-indigo-400">if</span> (ok) socket.<span class="text-teal-300">join</span>(<span class="text-emerald-400">`project:${id}`</span>);
+socket.<span class="c-fn">on</span>(<span class="c-str">'join:project'</span>, <span class="c-key">async</span> (id, ack) =&gt; {
+  <span class="c-key">const</span> ok = <span class="c-key">await</span> canAccessProject(socket.data.userId, id);
+  <span class="c-key">if</span> (ok) socket.<span class="c-fn">join</span>(<span class="c-str">`project:${id}`</span>);
   ack?.(ok);
 });</code></pre>
-            <div class="mt-3 pt-3 border-t border-white/[0.07] flex items-center justify-between text-[11px] text-zinc-400">
-              <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400"></span> Next.js · TypeScript</span>
-              <span>Socket.io · Prisma</span>
-            </div>
-          </div>
-
-          <!-- Floating Glass Chips -->
-          <div class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-xl bg-zinc-900/70 backdrop-blur-xl border border-teal-400/30 text-[11px] font-mono text-zinc-200 shadow-xl absolute -top-4 -right-3 float-slow pointer-events-none">
-            <span class="w-2 h-2 rounded-full bg-teal-400 animate-pulse"></span>
-            <span>real-time <strong class="text-teal-300">sync</strong></span>
-          </div>
-          <div class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-xl bg-zinc-900/70 backdrop-blur-xl border border-indigo-400/30 text-[11px] font-mono text-zinc-200 shadow-xl absolute -bottom-4 -left-3 float-slow-delay pointer-events-none">
-            <span class="w-2 h-2 rounded-full bg-pink-400"></span>
-            <span>typed <strong class="text-indigo-300">end to end</strong></span>
+          <div class="code-foot">
+            <span class="mono"><span class="ok-dot"></span> Next.js · TypeScript</span>
+            <span class="mono">Socket.io · Prisma</span>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- INFINITE TECH MARQUEE -->
-    <div class="border-y border-white/[0.08] bg-white/[0.02] backdrop-blur-md py-3.5 overflow-hidden">
-      <div class="animate-marquee flex items-center gap-10 text-xs font-mono text-zinc-400 uppercase tracking-widest">
-        <span>Next.js</span><span>◆</span>
-        <span>React</span><span>◆</span>
-        <span>TypeScript</span><span>◆</span>
-        <span>Prisma</span><span>◆</span>
-        <span>PostgreSQL</span><span>◆</span>
-        <span>Tailwind CSS</span><span>◆</span>
-        <span>Socket.io</span><span>◆</span>
-        <span>REST APIs</span><span>◆</span>
-        <span>Docker</span><span>◆</span>
-        <span>Git</span><span>◆</span>
-        <span>C++</span><span>◆</span>
-        <span>C#</span><span>◆</span>
-        <span>EN · AR</span><span>◆</span>
-        <!-- Duplicate for seamless loop -->
-        <span>Next.js</span><span>◆</span>
-        <span>React</span><span>◆</span>
-        <span>TypeScript</span><span>◆</span>
-        <span>Prisma</span><span>◆</span>
-        <span>PostgreSQL</span><span>◆</span>
-        <span>Tailwind CSS</span><span>◆</span>
-        <span>Socket.io</span><span>◆</span>
-        <span>REST APIs</span><span>◆</span>
-        <span>Docker</span><span>◆</span>
-        <span>Git</span><span>◆</span>
-        <span>C++</span><span>◆</span>
-        <span>C#</span><span>◆</span>
-        <span>EN · AR</span><span>◆</span>
+        <div class="float-chip chip-a" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg>
+          <span>real-time&nbsp;<b>sync</b></span>
+        </div>
+        <div class="float-chip chip-b" aria-hidden="true">
+          <span class="ok-dot"></span><span>typed <b>end to end</b></span>
+        </div>
       </div>
     </div>
 
-    <!-- SECTION 1: SELECTED WORK ("Built, not mocked.") -->
-    <section id="work" class="max-w-6xl mx-auto px-4 sm:px-6 py-24">
-      <div class="mb-12">
-        <span class="text-xs font-mono uppercase tracking-widest text-teal-400">01 // Selected Work</span>
-        <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Built, not mocked.</h2>
-        <p class="text-zinc-400 mt-2 max-w-2xl text-sm sm:text-base">
-          A public, end-to-end task platform — four task views, room-based live sync, and tests over the flows that matter. The source is open.
-        </p>
-      </div>
+    <a class="scroll-cue" href="#work" aria-label="Scroll to work">
+      <span class="mono">scroll</span>
+      <span class="cue-line" aria-hidden="true"></span>
+    </a>
+  </section>
 
-      <!-- FLAGSHIP PROJECT: TASKLY -->
-      <div class="bento-card p-6 sm:p-8 mb-6">
-        <div class="grid lg:grid-cols-12 gap-8 items-center">
-          <!-- Interactive Screenshot Preview Window -->
-          <div class="lg:col-span-6 space-y-3">
-            <div class="rounded-xl border border-white/[0.1] bg-zinc-950/85 backdrop-blur-xl overflow-hidden shadow-2xl tilt-card" data-tilt data-tilt-max="4" data-tilt-speed="400">
-              <!-- Browser Bar + View Switcher -->
-              <div class="px-3.5 py-2.5 bg-white/[0.04] border-b border-white/[0.07] flex items-center justify-between gap-2">
-                <div class="flex items-center gap-1.5">
-                  <span class="w-2.5 h-2.5 rounded-full bg-rose-500/70"></span>
-                  <span class="w-2.5 h-2.5 rounded-full bg-amber-500/70"></span>
-                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/70"></span>
-                </div>
-                <div class="flex items-center gap-1 bg-zinc-900/90 p-0.5 rounded-lg border border-white/[0.08] text-[11px] font-mono">
-                  <button onclick="switchShot(0)" id="shot-tab-0" class="px-2.5 py-1 rounded-md bg-teal-500/20 text-teal-300 transition">Dashboard</button>
-                  <button onclick="switchShot(1)" id="shot-tab-1" class="px-2.5 py-1 rounded-md text-zinc-400 hover:text-white transition">Kanban</button>
-                  <button onclick="switchShot(2)" id="shot-tab-2" class="px-2.5 py-1 rounded-md text-zinc-400 hover:text-white transition">Calendar</button>
-                </div>
-              </div>
-
-              <!-- Real Taskly Screenshot (Click to Enlarge in Lightbox) -->
-              <button type="button" onclick="openLightbox()" class="relative group block w-full text-left focus:outline-none">
-                <img id="taskly-shot" src="assets/img/taskly-dashboard.jpg" alt="Taskly dashboard with task distribution charts, completion rate and project stats" class="w-full h-auto object-cover aspect-[16/9] transition duration-300 group-hover:scale-[1.015]" />
-                <div class="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition flex items-end justify-between p-3 opacity-0 group-hover:opacity-100">
-                  <span class="px-2.5 py-1 rounded-md bg-zinc-950/90 backdrop-blur-md border border-white/15 text-[11px] font-mono text-zinc-200">Click to enlarge</span>
-                </div>
-              </button>
-            </div>
-            <div class="flex items-center justify-between text-[11px] font-mono text-zinc-500 px-1">
-              <span id="shot-caption">Taskly Dashboard — task distribution & completion stats</span>
-              <span>Open source</span>
-            </div>
-          </div>
-
-          <!-- Project Narrative & Direct Actions -->
-          <div class="lg:col-span-6 space-y-5">
-            <div class="flex items-center justify-between">
-              <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-indigo-500/15 text-indigo-300 border border-indigo-500/25">FULL-STACK • TASK PLATFORM</span>
-              <span class="text-xs font-mono text-zinc-500">EN + AR</span>
-            </div>
-
-            <div>
-              <h3 class="text-2xl sm:text-3xl font-bold text-white">Taskly</h3>
-              <p class="text-zinc-400 text-sm sm:text-base mt-2 leading-relaxed">
-                A task management platform for teams: workspaces, projects and sprints, with four ways to look at the same work — Kanban, list, Gantt and calendar — kept live across every connected client.
-              </p>
-            </div>
-
-            <ul class="space-y-2 text-sm text-zinc-300">
-              <li class="flex items-start gap-2">
-                <span class="text-teal-400 font-mono mt-0.5">→</span>
-                <span><strong class="text-white">Four views, one model:</strong> Kanban with drag-and-drop (dnd-kit), a sortable list, a dependency-aware Gantt, and a month calendar.</span>
-              </li>
-              <li class="flex items-start gap-2">
-                <span class="text-teal-400 font-mono mt-0.5">→</span>
-                <span><strong class="text-white">Live by default:</strong> Authenticated Socket.io middleware with NextAuth tokens and project-scoped rooms.</span>
-              </li>
-              <li class="flex items-start gap-2">
-                <span class="text-teal-400 font-mono mt-0.5">→</span>
-                <span><strong class="text-white">Ready for real use:</strong> Workspace roles, Tiptap rich text, 10 MB attachments, CSV/PDF export, and an English + Arabic interface.</span>
-              </li>
-            </ul>
-
-            <!-- Tech Pills -->
-            <div class="flex flex-wrap gap-2 pt-1">
-              <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/[0.05] border border-white/[0.09] text-zinc-300">Next.js 16</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/[0.05] border border-white/[0.09] text-zinc-300">React 19</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/[0.05] border border-white/[0.09] text-zinc-300">TypeScript</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/[0.05] border border-white/[0.09] text-zinc-300">Prisma</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/[0.05] border border-white/[0.09] text-zinc-300">Socket.io</span>
-              <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/[0.05] border border-white/[0.09] text-zinc-300">Tailwind 4</span>
-            </div>
-
-            <!-- Action Buttons -->
-            <div class="flex flex-wrap items-center gap-3 pt-2">
-              <a href="https://github.com/salehmuamar/taskly" target="_blank" rel="noopener noreferrer"
-                 class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white text-zinc-950 font-semibold text-xs hover:bg-zinc-200 transition">
-                <span>View the source</span>
-                <span>↗</span>
-              </a>
-              <a href="https://www.youtube.com/watch?v=WTpwOrH1K-0" target="_blank" rel="noopener noreferrer"
-                 class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.11] border border-white/[0.12] text-zinc-200 font-medium text-xs transition">
-                <span>Watch demo</span>
-                <span>▶</span>
-              </a>
-              <button onclick="openCaseStudy()"
-                 class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-teal-500/10 hover:bg-teal-500/20 border border-teal-500/25 text-teal-300 font-mono text-xs transition">
-                <span>Architecture Notes</span>
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- TASKLY ARCHITECTURE FACETS -->
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        <div class="bento-card p-5 space-y-2">
-          <span class="text-xs font-mono text-teal-400">VIEWS</span>
-          <h3 class="text-base font-bold text-white">Kanban, list, Gantt, calendar</h3>
-          <p class="text-xs text-zinc-400 leading-relaxed">Column moves, sorting, task dependencies and drag-to-reschedule — all rendering the same Prisma model underneath.</p>
-        </div>
-        <div class="bento-card p-5 space-y-2">
-          <span class="text-xs font-mono text-indigo-400">REAL-TIME</span>
-          <h3 class="text-base font-bold text-white">Rooms, not polling</h3>
-          <p class="text-xs text-zinc-400 leading-relaxed">Created, updated and status-changed events are broadcast to the right project and user rooms, so no view goes stale.</p>
-        </div>
-        <div class="bento-card p-5 space-y-2">
-          <span class="text-xs font-mono text-emerald-400">DATA</span>
-          <h3 class="text-base font-bold text-white">Prisma + PostgreSQL</h3>
-          <p class="text-xs text-zinc-400 leading-relaxed">Versioned migrations and seeded demo data; SQLite locally, PostgreSQL in production, one schema for both.</p>
-        </div>
-        <div class="bento-card p-5 space-y-2">
-          <span class="text-xs font-mono text-amber-400">QUALITY</span>
-          <h3 class="text-base font-bold text-white">Vitest + Playwright</h3>
-          <p class="text-xs text-zinc-400 leading-relaxed">Unit tests on the domain logic, E2E tests over auth and task flows, ESLint 9, and Docker for a reproducible run.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 2: TOOLS I ACTUALLY USE -->
-    <section id="stack" class="max-w-6xl mx-auto px-4 sm:px-6 py-20 border-t border-white/[0.06]">
-      <div class="mb-12">
-        <span class="text-xs font-mono uppercase tracking-widest text-teal-400">02 // Toolkit</span>
-        <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Tools I actually use.</h2>
-        <p class="text-zinc-400 mt-2 max-w-2xl text-sm sm:text-base">
-          The tools I reach for on a real build — each one there because it solved a problem, not because it was trending.
-        </p>
-      </div>
-
-      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 mb-5">
-        <div class="bento-card p-6 space-y-4">
-          <div class="w-9 h-9 rounded-lg bg-indigo-500/15 border border-indigo-500/25 flex items-center justify-center text-indigo-300 font-mono text-sm">01</div>
-          <h3 class="text-lg font-bold text-white">Backend and data</h3>
-          <p class="text-xs text-zinc-400 leading-relaxed">Next.js route handlers backed by Prisma — PostgreSQL in production, SQLite locally. Zod validates every payload; NextAuth keeps sessions server-side.</p>
-          <div class="flex flex-wrap gap-1.5 pt-2">
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">Next.js API</span>
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">Prisma</span>
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">PostgreSQL</span>
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">Zod</span>
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">NextAuth</span>
-          </div>
-        </div>
-
-        <div class="bento-card p-6 space-y-4">
-          <div class="w-9 h-9 rounded-lg bg-teal-500/15 border border-teal-500/25 flex items-center justify-center text-teal-300 font-mono text-sm">02</div>
-          <h3 class="text-lg font-bold text-white">Frontend</h3>
-          <p class="text-xs text-zinc-400 leading-relaxed">React 19 on the App Router with TypeScript and Tailwind 4. Tiptap for rich text, dnd-kit for drag-and-drop, Recharts for the dashboard.</p>
-          <div class="flex flex-wrap gap-1.5 pt-2">
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">React 19</span>
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">Next.js</span>
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">TypeScript</span>
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">Tailwind 4</span>
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">Tiptap</span>
-          </div>
-        </div>
-
-        <div class="bento-card p-6 space-y-4">
-          <div class="w-9 h-9 rounded-lg bg-emerald-500/15 border border-emerald-500/25 flex items-center justify-center text-emerald-300 font-mono text-sm">03</div>
-          <h3 class="text-lg font-bold text-white">Real-time</h3>
-          <p class="text-xs text-zinc-400 leading-relaxed">A custom Node server mounts Socket.io beside Next.js — per-project and per-user rooms, live task events, notifications without polling.</p>
-          <div class="flex flex-wrap gap-1.5 pt-2">
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">Socket.io</span>
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">WebSockets</span>
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">Node.js</span>
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">Rooms</span>
-          </div>
-        </div>
-
-        <div class="bento-card p-6 space-y-4">
-          <div class="w-9 h-9 rounded-lg bg-pink-500/15 border border-pink-500/25 flex items-center justify-center text-pink-300 font-mono text-sm">04</div>
-          <h3 class="text-lg font-bold text-white">Delivery and quality</h3>
-          <p class="text-xs text-zinc-400 leading-relaxed">Vitest and Playwright across unit and end-to-end flows, ESLint 9, Docker Compose for reproducible runs, deployable to Vercel or any Node host.</p>
-          <div class="flex flex-wrap gap-1.5 pt-2">
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">Vitest</span>
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">Playwright</span>
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">Docker</span>
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">ESLint</span>
-            <span class="px-2 py-1 rounded text-[11px] font-mono bg-white/[0.05] text-zinc-300">Vercel</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Wide Rule Card -->
-      <div class="bento-card p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-        <div class="space-y-1.5 max-w-xl">
-          <p class="text-base sm:text-lg font-medium text-zinc-100">“Model the data properly, validate at the boundary, and keep the UI a thin layer over both.”</p>
-          <p class="text-xs font-mono text-teal-400">— the rule behind Taskly</p>
-        </div>
-        <div class="grid grid-cols-3 gap-6 shrink-0 border-t lg:border-t-0 lg:border-l border-white/[0.08] pt-4 lg:pt-0 lg:pl-8">
-          <div><div class="text-xl font-bold font-mono text-white">1</div><div class="text-[11px] text-zinc-400">flagship product</div></div>
-          <div><div class="text-xl font-bold font-mono text-teal-400">4</div><div class="text-[11px] text-zinc-400">views, one model</div></div>
-          <div><div class="text-xl font-bold font-mono text-indigo-400">2</div><div class="text-[11px] text-zinc-400">languages (EN + AR)</div></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 3: INTERACTIVE PIPELINE ("From schema to shipped UI.") -->
-    <section id="workflow" class="max-w-6xl mx-auto px-4 sm:px-6 py-20 border-t border-white/[0.06]">
-      <div class="mb-12">
-        <span class="text-xs font-mono uppercase tracking-widest text-teal-400">03 // Process</span>
-        <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">From schema to shipped UI.</h2>
-        <p class="text-zinc-400 mt-2 max-w-2xl text-sm sm:text-base">
-          The order I build in, learned by shipping one product properly instead of ten demos. Click each stage to inspect Taskly's pipeline.
-        </p>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-5 mb-6">
-        <button onclick="selectStage(0)" id="stage-0" class="bento-card p-6 text-left border-teal-500/40 bg-teal-500/[0.06]">
-          <div class="text-xs font-mono text-teal-400 mb-2">01 · MODEL</div>
-          <h3 class="text-lg font-bold text-white">Schema first. <span class="text-teal-300">Prisma & PostgreSQL.</span></h3>
-          <p class="text-xs text-zinc-400 mt-2 leading-relaxed">
-            Workspaces hold projects, projects hold tasks and sprints, tasks carry assignees, comments and attachments. Versioned migrations and one-command seeding.
-          </p>
-        </button>
-
-        <button onclick="selectStage(1)" id="stage-1" class="bento-card p-6 text-left">
-          <div class="text-xs font-mono text-zinc-500 mb-2">02 · BUILD</div>
-          <h3 class="text-lg font-bold text-white">Typed contracts. <span class="text-indigo-300">Next.js, Zod & NextAuth.</span></h3>
-          <p class="text-xs text-zinc-400 mt-2 leading-relaxed">
-            Route handlers for tasks, projects, sprints and attachments. Every payload validated with Zod, every permission checked server-side.
-          </p>
-        </button>
-
-        <button onclick="selectStage(2)" id="stage-2" class="bento-card p-6 text-left">
-          <div class="text-xs font-mono text-zinc-500 mb-2">03 · PROVE</div>
-          <h3 class="text-lg font-bold text-white">Live, then tested. <span class="text-emerald-300">Socket.io, Vitest & Playwright.</span></h3>
-          <p class="text-xs text-zinc-400 mt-2 leading-relaxed">
-            Changes broadcast through Socket.io rooms so every open view stays current, backed by unit and E2E tests over auth and task flows.
-          </p>
-        </button>
-      </div>
-
-      <!-- Interactive Stage Code Output -->
-      <div class="bento-card p-5 font-mono text-xs">
-        <div class="flex items-center justify-between text-zinc-500 pb-3 mb-3 border-b border-white/[0.07]">
-          <span id="stage-filename">prisma/schema.prisma</span>
-          <span class="text-teal-400">Taskly Pipeline Inspector</span>
-        </div>
-        <pre id="stage-code" class="text-zinc-300 overflow-x-auto leading-relaxed">model Task {
-  id          String     @id @default(cuid())
-  title       String
-  status      TaskStatus @default(TODO)
-  projectId   String
-  assigneeId  String?
-  dueDate     DateTime?
-
-  @@index([projectId, status])
-}</pre>
-      </div>
-    </section>
-
-    <!-- SECTION 4: ABOUT & CREDENTIALS -->
-    <section id="about" class="max-w-6xl mx-auto px-4 sm:px-6 py-20 border-t border-white/[0.06]">
-      <div class="grid lg:grid-cols-12 gap-10 items-start">
-        <div class="lg:col-span-6 space-y-5">
-          <span class="text-xs font-mono uppercase tracking-widest text-teal-400">04 // About</span>
-          <h2 class="text-3xl sm:text-4xl font-bold text-white leading-tight">
-            Typed end to end, <br />real-time by default.
-          </h2>
-          <p class="text-zinc-400 text-sm sm:text-base leading-relaxed">
-            I'm <strong class="text-zinc-200">Saleh Hisham Khalil Muamar</strong> — a Computer Science student at Jerash Private University in Amman (GPA 80%, Very Good). I build full-stack web apps with Next.js, React, TypeScript and Prisma, and I care about the parts users never see: the schema, the validation, and the auth checks.
-          </p>
-          <p class="text-zinc-400 text-sm leading-relaxed">
-            I'm looking for a junior web / full-stack role where I can grow inside a professional team. I learn fast, adapt quickly, and back it up with real builds — Taskly is a full task platform with real-time collaboration, four views, and a public repository.
-          </p>
-
-          <div class="flex flex-wrap items-center gap-3 pt-2">
-            <a href="assets/cv/Saleh_Muamar_Developer.docx" download
-               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white text-zinc-950 font-semibold text-xs hover:bg-zinc-200 transition">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></svg>
-              <span>Download CV</span>
-            </a>
-            <a href="tel:+962780416659"
-               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/[0.05] hover:bg-white/[0.1] border border-white/[0.1] text-zinc-200 font-mono text-xs transition">
-              <span>+962 78 041 6659</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="lg:col-span-6 space-y-4">
-          <!-- Profile & Live Amman Time Card -->
-          <div class="bento-card p-6 border-indigo-500/20 flex items-center justify-between gap-4">
-            <div class="flex items-center gap-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-500 via-teal-400 to-pink-500 flex items-center justify-center font-bold text-zinc-950 text-base shrink-0">
-                SM
-              </div>
-              <div>
-                <div class="text-sm font-bold text-white">Saleh H. Muamar</div>
-                <div class="text-xs text-zinc-400">CS Student · Full-Stack Dev · Amman, Jordan</div>
-                <div class="text-[11px] font-mono text-teal-400 mt-1" id="localTime">Amman (UTC+3)</div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 4 Authentic Highlights -->
-          <div class="grid sm:grid-cols-2 gap-3">
-            <div class="bento-card p-4">
-              <div class="text-xs font-mono text-teal-400 mb-1">01 // EDUCATION</div>
-              <div class="text-xs font-bold text-white">B.Sc. Computer Science</div>
-              <p class="text-xs text-zinc-400 mt-1">Jerash Private University — GPA 80% (Very Good), Feb 2023 – present.</p>
-            </div>
-            <div class="bento-card p-4">
-              <div class="text-xs font-mono text-indigo-400 mb-1">02 // ENGINEERING</div>
-              <div class="text-xs font-bold text-white">Hands-on builder</div>
-              <p class="text-xs text-zinc-400 mt-1">Full-stack apps with Next.js, TypeScript, Prisma and REST APIs.</p>
-            </div>
-            <div class="bento-card p-4">
-              <div class="text-xs font-mono text-emerald-400 mb-1">03 // CERTIFICATIONS</div>
-              <div class="text-xs font-bold text-white">Certified foundations</div>
-              <p class="text-xs text-zinc-400 mt-1">TCM Practical Help Desk, Cisco Networking Basics, NCSC Cyber Warriors.</p>
-            </div>
-            <div class="bento-card p-4">
-              <div class="text-xs font-mono text-pink-400 mb-1">04 // MINDSET</div>
-              <div class="text-xs font-bold text-white">Fast learner</div>
-              <p class="text-xs text-zinc-400 mt-1">Adaptable, problem-solver, committed to growing in software engineering.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 5: CONTACT -->
-    <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 py-20">
-      <div class="bento-card p-8 sm:p-12 relative overflow-hidden">
-        <div class="absolute inset-0 bg-gradient-to-r from-indigo-500/10 via-teal-500/5 to-pink-500/10 pointer-events-none"></div>
-        <div class="relative z-10 space-y-8">
-          <div class="max-w-2xl space-y-4">
-            <span class="text-xs font-mono uppercase tracking-widest text-teal-400">05 // Contact</span>
-            <h2 class="text-3xl sm:text-4xl font-bold text-white">
-              Have something that needs to actually work?
-            </h2>
-            <p class="text-zinc-300 text-sm sm:text-base leading-relaxed">
-              I'm looking for a junior web / full-stack role in Amman or remote. Email, WhatsApp or LinkedIn — and the code is public on GitHub.
-            </p>
-            <div class="flex flex-wrap items-center gap-3 pt-1">
-              <a href="mailto:salehmuammr30@gmail.com?subject=Hello%20Saleh" class="px-6 py-3 rounded-xl bg-white text-zinc-950 font-semibold text-sm hover:bg-zinc-200 transition">
-                Email me
-              </a>
-              <button onclick="copyEmail()" class="px-6 py-3 rounded-xl bg-white/[0.06] hover:bg-white/[0.11] border border-white/[0.14] text-white font-mono text-sm transition">
-                Copy Email Address
-              </button>
-            </div>
-          </div>
-
-          <!-- 4 Direct Contact Cards -->
-          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-2">
-            <a href="mailto:salehmuammr30@gmail.com" class="p-4 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] backdrop-blur-md border border-white/[0.09] transition flex items-center justify-between gap-2">
-              <div>
-                <div class="text-[11px] font-mono text-zinc-400">Email</div>
-                <div class="text-xs font-medium text-white mt-0.5 truncate">salehmuammr30@gmail.com</div>
-              </div>
-              <span class="text-zinc-400 text-xs">↗</span>
-            </a>
-            <a href="https://wa.me/962780416659" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] backdrop-blur-md border border-white/[0.09] transition flex items-center justify-between gap-2">
-              <div>
-                <div class="text-[11px] font-mono text-zinc-400">WhatsApp</div>
-                <div class="text-xs font-medium text-white mt-0.5">+962 78 041 6659</div>
-              </div>
-              <span class="text-zinc-400 text-xs">↗</span>
-            </a>
-            <a href="https://www.linkedin.com/in/saleh-muamar" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] backdrop-blur-md border border-white/[0.09] transition flex items-center justify-between gap-2">
-              <div>
-                <div class="text-[11px] font-mono text-zinc-400">LinkedIn</div>
-                <div class="text-xs font-medium text-white mt-0.5">in/saleh-muamar</div>
-              </div>
-              <span class="text-zinc-400 text-xs">↗</span>
-            </a>
-            <a href="https://github.com/salehmuamar" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] backdrop-blur-md border border-white/[0.09] transition flex items-center justify-between gap-2">
-              <div>
-                <div class="text-[11px] font-mono text-zinc-400">GitHub</div>
-                <div class="text-xs font-medium text-white mt-0.5">github.com/salehmuamar</div>
-              </div>
-              <span class="text-zinc-400 text-xs">↗</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="relative z-10 border-t border-white/[0.06] py-8 text-xs font-mono text-zinc-500">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div>© 2026 Saleh Muamar. Designed and built by hand.</div>
-      <div class="flex items-center gap-5">
-        <a href="https://github.com/salehmuamar" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-300 transition">GitHub</a>
-        <a href="https://www.linkedin.com/in/saleh-muamar" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-300 transition">LinkedIn</a>
-        <a href="#top" class="hover:text-zinc-300 transition">Back to top ↑</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- TASKLY ARCHITECTURE MODAL -->
-  <div id="case-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md">
-    <div class="bento-card max-w-2xl w-full p-6 sm:p-8 border-white/15 max-h-[88vh] overflow-y-auto space-y-6">
-      <div class="flex items-center justify-between border-b border-white/[0.08] pb-4">
-        <div>
-          <span class="text-xs font-mono text-teal-400">ARCHITECTURE NOTES</span>
-          <h3 class="text-2xl font-bold text-white mt-1">Taskly — System Design</h3>
-        </div>
-        <button onclick="closeCaseStudy()" class="p-2 rounded-lg bg-white/[0.05] hover:bg-white/[0.1] text-zinc-400 hover:text-white" aria-label="Close">✕</button>
-      </div>
-
-      <div class="space-y-4 text-sm text-zinc-300 leading-relaxed">
-        <div>
-          <h4 class="font-bold text-white text-base mb-1">1. Four Views, One Relational Model</h4>
-          <p class="text-zinc-400">Workspaces, projects, sprints, tasks, assignees, comments, and 10 MB attachments live in a single Prisma schema (SQLite locally, PostgreSQL in production). Kanban (dnd-kit), sortable list, dependency-aware Gantt, and month calendar all read and mutate the same model.</p>
-        </div>
-        <div>
-          <h4 class="font-bold text-white text-base mb-1">2. Authenticated Real-Time Rooms</h4>
-          <p class="text-zinc-400">A custom Node server mounts Socket.io alongside Next.js 16, authenticating handshakes via NextAuth tokens and verifying project access before joining rooms so task updates sync immediately across teammates.</p>
-        </div>
-        <div>
-          <h4 class="font-bold text-white text-base mb-1">3. Validation, Auth & Automated Testing</h4>
-          <p class="text-zinc-400">Every API payload is parsed with Zod and authorized server-side via NextAuth. Core domain logic is verified with Vitest unit tests, and auth/task workflows are guarded by Playwright E2E tests inside a Docker Compose setup.</p>
-        </div>
-      </div>
-
-      <div class="pt-4 border-t border-white/[0.08] flex items-center justify-between">
-        <a href="https://github.com/salehmuamar/taskly" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-teal-400 hover:underline">github.com/salehmuamar/taskly ↗</a>
-        <button onclick="closeCaseStudy()" class="px-5 py-2 rounded-xl bg-white text-zinc-950 font-semibold text-xs">Close</button>
-      </div>
+  <!-- ══════════════ MARQUEE ══════════════ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marqueeTrack">
+      <span>Next.js</span><i>◆</i><span>React</span><i>◆</i><span>TypeScript</span><i>◆</i><span>Prisma</span><i>◆</i><span>PostgreSQL</span><i>◆</i><span>Tailwind CSS</span><i>◆</i><span>Socket.io</span><i>◆</i><span>REST APIs</span><i>◆</i><span>Docker</span><i>◆</i><span>Git</span><i>◆</i><span>C++</span><i>◆</i><span>C#</span><i>◆</i><span>EN · AR</span><i>◆</i>
+      <span>Next.js</span><i>◆</i><span>React</span><i>◆</i><span>TypeScript</span><i>◆</i><span>Prisma</span><i>◆</i><span>PostgreSQL</span><i>◆</i><span>Tailwind CSS</span><i>◆</i><span>Socket.io</span><i>◆</i><span>REST APIs</span><i>◆</i><span>Docker</span><i>◆</i><span>Git</span><i>◆</i><span>C++</span><i>◆</i><span>C#</span><i>◆</i><span>EN · AR</span><i>◆</i>
     </div>
   </div>
 
-  <!-- LIGHTBOX MODAL FOR SCREENSHOTS -->
-  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/90 backdrop-blur-md" onclick="closeLightbox()">
-    <button onclick="closeLightbox()" aria-label="Close screenshot" class="fixed top-5 right-5 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white text-xl flex items-center justify-center">×</button>
-    <img id="lightbox-img" src="" alt="" class="max-w-5xl w-full rounded-xl border border-white/15 shadow-2xl" onclick="event.stopPropagation()" />
-  </div>
-
-  <!-- COMMAND PALETTE (⌘K / Ctrl+K) -->
-  <div id="palette" class="fixed inset-0 z-50 hidden items-start justify-center pt-24 p-4 bg-black/75 backdrop-blur-sm" onclick="closePalette()">
-    <div class="bento-card max-w-lg w-full border-white/15 overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
-      <div class="flex items-center gap-3 px-4 py-3 border-b border-white/[0.08]">
-        <svg class="w-4 h-4 text-zinc-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
-        <input id="palette-input" type="text" placeholder="Jump to section, copy email, open GitHub…" class="w-full bg-transparent text-sm text-white placeholder-zinc-500 focus:outline-none" oninput="filterPalette(this.value)" />
-        <kbd class="px-1.5 py-0.5 rounded bg-white/[0.06] text-[10px] font-mono text-zinc-400">ESC</kbd>
+  <!-- ══════════════ WORK ══════════════ -->
+<section class="section" id="work" aria-labelledby="workTitle">
+  <div class="wrap">
+    <header class="section-head">
+      <div data-reveal>
+        <p class="eyebrow"><span class="idx">01</span> Selected work</p>
+        <h2 class="section-title" id="workTitle">Built, not mocked.</h2>
+        <p class="section-sub">A public, end-to-end task platform — four task views, room-based live sync, and tests over the flows that matter. The source is open.</p>
       </div>
-      <div id="palette-list" class="p-2 max-h-72 overflow-y-auto space-y-1 text-sm"></div>
+    </header>
+
+    <div class="projects" id="projects">
+      <!-- ══ Taskly ══ -->
+      <article class="proj proj-featured" data-reveal>
+        <div class="proj-media media-shot">
+          <div class="shot-frame">
+            <img class="is-active" src="assets/img/taskly-dashboard.jpg" width="1200" height="542" alt="Taskly dashboard with task distribution charts, completion rate and project stats" fetchpriority="high" decoding="async" />
+            <img src="assets/img/taskly-board.jpg" width="1000" height="442" alt="Taskly Kanban board with to-do, in-progress and done columns" loading="lazy" decoding="async" />
+            <img src="assets/img/taskly-calendar.jpg" width="1000" height="440" alt="Taskly calendar view with tasks laid out by due date" loading="lazy" decoding="async" />
+          </div>
+          <div class="shot-nav" role="group" aria-label="Choose a Taskly screenshot">
+            <button class="shot-btn is-active" type="button" data-shot="0" aria-pressed="true">Dashboard</button>
+            <button class="shot-btn" type="button" data-shot="1" aria-pressed="false">Kanban</button>
+            <button class="shot-btn" type="button" data-shot="2" aria-pressed="false">Calendar</button>
+          </div>
+          <span class="proj-flag">Open source</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta"><span class="mono">Full-Stack</span><span class="dot-sep" aria-hidden="true">•</span><span class="mono">Task platform</span></div>
+          <h3 class="proj-title">Taskly</h3>
+          <p class="proj-desc">
+            A task management platform for teams: workspaces, projects and sprints, with four
+            ways to look at the same work — Kanban, list, Gantt and calendar — kept live across
+            every connected client.
+          </p>
+          <ul class="proj-points">
+            <li><strong>Four views, one model</strong> — Kanban with drag-and-drop (dnd-kit), a sortable list, a dependency-aware Gantt, and a month calendar.</li>
+            <li><strong>Live by default</strong> — a custom Node server mounts Socket.io beside Next.js; session-authenticated project rooms push task events the moment they happen.</li>
+            <li><strong>Ready for real use</strong> — workspace roles, Tiptap rich text, 10 MB attachments, CSV/PDF export, and an English + Arabic interface.</li>
+          </ul>
+          <ul class="proj-tags"><li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Prisma</li><li>Socket.io</li><li>Tailwind 4</li></ul>
+          <div class="proj-links">
+            <a href="https://github.com/salehmuamar/taskly" target="_blank" rel="noopener noreferrer" class="link-arrow" aria-label="Taskly repository on GitHub">
+              View the source
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            </a>
+            <a href="https://www.youtube.com/watch?v=WTpwOrH1K-0" target="_blank" rel="noopener noreferrer" class="link-arrow" aria-label="Watch the Taskly demo video on YouTube">
+              Watch demo
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 8 6 4-6 4V8Z"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <div class="work-facets">
+        <article class="facet" data-reveal>
+          <p class="mono">Views</p>
+          <h3>Kanban, list, Gantt, calendar</h3>
+          <p>Column moves, sorting, task dependencies and drag-to-reschedule — all rendering the same Prisma model underneath.</p>
+        </article>
+        <article class="facet" data-reveal style="--d:60ms">
+          <p class="mono">Real-time</p>
+          <h3>Rooms, not polling</h3>
+          <p>Created, updated and deleted tasks, plus comments and attachments, are broadcast to authorized project rooms — open views refresh themselves.</p>
+        </article>
+        <article class="facet" data-reveal style="--d:120ms">
+          <p class="mono">Data</p>
+          <h3>Prisma + PostgreSQL</h3>
+          <p>Versioned PostgreSQL migrations and seeded demo data; one schema, one source of truth.</p>
+        </article>
+        <article class="facet" data-reveal style="--d:180ms">
+          <p class="mono">Quality</p>
+          <h3>Vitest + Playwright</h3>
+          <p>Unit tests on the domain logic, E2E tests over auth and task flows, ESLint 9, and Docker for a reproducible run.</p>
+        </article>
+      </div>
+
+      <p class="more-link" data-reveal>
+        More of my code lives on
+        <a class="link-arrow" href="https://github.com/salehmuamar" target="_blank" rel="noopener noreferrer">
+          GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </p>
     </div>
   </div>
+</section>
 
-  <!-- INTERACTIVITY & ANIMATION SCRIPT -->
-  <script>
-    // 1. Mouse-tracking radial RGB spotlight border on Bento cards
-    document.querySelectorAll('.bento-card').forEach(card => {
-      card.addEventListener('mousemove', e => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
-        card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
-      });
-    });
 
-    // 2. Rotating role subtitle
-    const roles = ['Next.js apps', 'real-time tasks', 'typed end to end', 'tested flows'];
-    let roleIdx = 0;
-    setInterval(() => {
-      const el = document.getElementById('rotating-role');
-      el.style.opacity = '0';
-      setTimeout(() => {
-        roleIdx = (roleIdx + 1) % roles.length;
-        el.textContent = roles[roleIdx];
-        el.style.opacity = '1';
-      }, 250);
-    }, 2600);
+  <!-- ══════════════ STACK ══════════════ -->
+  <section class="section" id="stack" aria-labelledby="stackTitle">
+    <div class="wrap">
+      <header class="section-head">
+        <div data-reveal>
+          <p class="eyebrow"><span class="idx">02</span> Toolkit</p>
+          <h2 class="section-title" id="stackTitle">Tools I actually use.</h2>
+          <p class="section-sub">The tools I reach for on a real build — each one there because it solved a problem, not because it was trending.</p>
+        </div>
+      </header>
 
-    // 3. Live Amman (UTC+3) clock
-    function updateClock() {
-      const el = document.getElementById('localTime');
-      if (!el) return;
-      try {
-        const t = new Intl.DateTimeFormat('en-GB', {
-          timeZone: 'Asia/Amman', hour: '2-digit', minute: '2-digit', hour12: false
-        }).format(new Date());
-        el.textContent = `${t} Amman (UTC+3)`;
-      } catch {}
-    }
-    updateClock();
-    setInterval(updateClock, 30000);
+      <div class="bento">
+        <article class="bento-card bento-lg" data-reveal>
+          <span class="bento-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3 3 8v8l9 5 9-5V8l-9-5Z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>
+          </span>
+          <h3>Backend and data</h3>
+          <p>Next.js route handlers backed by Prisma and PostgreSQL. Zod validates request payloads; NextAuth keeps sessions server-side and signs the Socket.io handshake.</p>
+          <ul class="tag-row"><li>Next.js API</li><li>Prisma</li><li>PostgreSQL</li><li>Zod</li><li>NextAuth</li></ul>
+        </article>
 
-    // 4. One-click copy email with toast feedback
-    function copyEmail() {
-      const email = 'salehmuammr30@gmail.com';
-      navigator.clipboard.writeText(email).then(() => showToast(`Copied ${email}`));
-    }
-    function showToast(msg) {
-      const toast = document.getElementById('toast');
-      document.getElementById('toast-msg').textContent = msg;
-      toast.classList.remove('translate-y-20', 'opacity-0');
-      setTimeout(() => toast.classList.add('translate-y-20', 'opacity-0'), 2600);
-    }
+        <article class="bento-card" data-reveal style="--d:60ms">
+          <span class="bento-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="2.4"/><ellipse cx="12" cy="12" rx="10" ry="4.4"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/></svg>
+          </span>
+          <h3>Frontend</h3>
+          <p>React 19 on the App Router with TypeScript and Tailwind 4. Tiptap for rich text, dnd-kit for drag-and-drop, Recharts for the dashboard.</p>
+          <ul class="tag-row"><li>React 19</li><li>Next.js</li><li>TypeScript</li><li>Tailwind 4</li><li>Tiptap</li></ul>
+        </article>
 
-    // 5. Taskly Real Screenshot Switcher + Lightbox
-    const shots = [
-      {
-        src: 'assets/img/taskly-dashboard.jpg',
-        alt: 'Taskly dashboard with task distribution charts, completion rate and project stats',
-        caption: 'Taskly Dashboard — task distribution & completion stats'
-      },
-      {
-        src: 'assets/img/taskly-board.jpg',
-        alt: 'Taskly Kanban board with to-do, in-progress and done columns',
-        caption: 'Taskly Kanban — drag-and-drop columns (dnd-kit)'
-      },
-      {
-        src: 'assets/img/taskly-calendar.jpg',
-        alt: 'Taskly calendar view with tasks laid out by due date',
-        caption: 'Taskly Calendar — tasks laid out by due date'
-      }
-    ];
-    let currentShot = 0;
+        <article class="bento-card" data-reveal style="--d:120ms">
+          <span class="bento-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12a9 9 0 0 1 18 0"/><path d="M7 12a5 5 0 0 1 10 0"/><circle cx="12" cy="16" r="1.4"/><path d="M12 17v4"/></svg>
+          </span>
+          <h3>Real-time</h3>
+          <p>A custom Node server mounts Socket.io beside Next.js — session-authenticated project rooms, live task events, notifications without polling.</p>
+          <ul class="tag-row"><li>Socket.io</li><li>WebSockets</li><li>Node.js</li><li>Rooms</li></ul>
+        </article>
 
-    function switchShot(idx) {
-      currentShot = idx;
-      const img = document.getElementById('taskly-shot');
-      img.src = shots[idx].src;
-      img.alt = shots[idx].alt;
-      document.getElementById('shot-caption').textContent = shots[idx].caption;
-      [0, 1, 2].forEach(i => {
-        const btn = document.getElementById(`shot-tab-${i}`);
-        btn.className = i === idx
-          ? 'px-2.5 py-1 rounded-md bg-teal-500/20 text-teal-300 transition'
-          : 'px-2.5 py-1 rounded-md text-zinc-400 hover:text-white transition';
-      });
-    }
+        <article class="bento-card" data-reveal style="--d:180ms">
+          <span class="bento-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+          </span>
+          <h3>Delivery and quality</h3>
+          <p>Vitest and Playwright across unit and end-to-end flows, ESLint 9, Docker Compose for reproducible runs, deployable to any long-running Node host.</p>
+          <ul class="tag-row"><li>Vitest</li><li>Playwright</li><li>Docker</li><li>ESLint</li><li>Node.js</li></ul>
+        </article>
 
-    function openLightbox() {
-      const lb = document.getElementById('lightbox');
-      const img = document.getElementById('lightbox-img');
-      img.src = shots[currentShot].src;
-      img.alt = shots[currentShot].alt;
-      lb.classList.remove('hidden');
-      lb.classList.add('flex');
-    }
-    function closeLightbox() {
-      const lb = document.getElementById('lightbox');
-      lb.classList.add('hidden');
-      lb.classList.remove('flex');
-    }
+        <article class="bento-card bento-wide" data-reveal style="--d:60ms">
+          <div class="bento-quote">
+            <p>“Model the data properly, validate at the boundary, and keep the UI a thin layer over both.”</p>
+            <span class="mono">— the rule behind Taskly</span>
+          </div>
+          <div class="bento-metrics">
+            <div><b>74</b><span>passing unit tests</span></div>
+            <div><b>4</b><span>task views on one model</span></div>
+            <div><b>2</b><span>languages, EN + AR</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    // 6. Interactive Workflow Stage Switcher (Taskly Pipeline)
-    const stages = [
-      {
-        file: 'prisma/schema.prisma',
-        code: `model Task {\n  id          String     @id @default(cuid())\n  title       String\n  status      TaskStatus @default(TODO)\n  projectId   String\n  assigneeId  String?\n  dueDate     DateTime?\n\n  @@index([projectId, status])\n}`
-      },
-      {
-        file: 'src/lib/validation/task.ts',
-        code: `export const createTaskSchema = z.object({\n  title: z.string().min(1).max(160),\n  projectId: z.string().cuid(),\n  status: z.enum(['TODO', 'IN_PROGRESS', 'DONE']),\n}); // Validated on Next.js API + NextAuth session`
-      },
-      {
-        file: 'tests/task-flow.spec.ts',
-        code: `test('moves task across Kanban and broadcasts room event', async ({ page }) => {\n  await page.goto('/projects/demo');\n  await page.getByRole('button', { name: 'Move to Done' }).click();\n  await expect(page.getByTestId('col-done')).toContainText('Shipped');\n});`
-      }
-    ];
+  <!-- ══════════════ EXPERIENCE ══════════════ -->
+<section class="section" id="experience" aria-labelledby="expTitle">
+  <div class="wrap">
+    <header class="section-head">
+      <div data-reveal>
+        <p class="eyebrow"><span class="idx">03</span> Process</p>
+        <h2 class="section-title" id="expTitle">From schema to shipped UI.</h2>
+        <p class="section-sub">The order I build in, learned by shipping one product properly instead of ten demos.</p>
+      </div>
+    </header>
 
-    function selectStage(idx) {
-      document.getElementById('stage-filename').textContent = stages[idx].file;
-      document.getElementById('stage-code').textContent = stages[idx].code;
-      [0, 1, 2].forEach(i => {
-        const el = document.getElementById(`stage-${i}`);
-        if (i === idx) {
-          el.classList.add('border-teal-500/40', 'bg-teal-500/[0.06]');
-        } else {
-          el.classList.remove('border-teal-500/40', 'bg-teal-500/[0.06]');
-        }
-      });
-    }
+    <ol class="timeline">
+      <li class="tl-item" data-reveal>
+        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="tl-content">
+          <p class="tl-when mono">01 · Model</p>
+          <h3>Schema first <span class="tl-company">· Prisma and PostgreSQL</span></h3>
+          <p>Workspaces hold projects, projects hold tasks and sprints, tasks carry assignees, comments and attachments. Migrations are versioned and the seed script makes the whole app demoable in one command.</p>
+          <ul class="tag-row tag-row-dim"><li>Prisma</li><li>PostgreSQL</li><li>Migrations</li><li>Seeding</li></ul>
+        </div>
+      </li>
+      <li class="tl-item" data-reveal style="--d:80ms">
+        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="tl-content">
+          <p class="tl-when mono">02 · Build</p>
+          <h3>Typed contracts <span class="tl-company">· Next.js, Zod and NextAuth</span></h3>
+          <p>Route handlers for tasks, projects, sprints, workspaces and attachments. Request payloads are validated with Zod, permissions are checked server-side, and sessions are never trusted from the browser.</p>
+          <ul class="tag-row tag-row-dim"><li>Next.js</li><li>TypeScript</li><li>Zod</li><li>NextAuth</li></ul>
+        </div>
+      </li>
+      <li class="tl-item" data-reveal style="--d:160ms">
+        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="tl-content">
+          <p class="tl-when mono">03 · Prove</p>
+          <h3>Live, then tested <span class="tl-company">· Socket.io, Vitest and Playwright</span></h3>
+          <p>Changes broadcast through Socket.io rooms so every open view stays current, then the flows that matter — auth, creating and moving tasks — are covered by unit and end-to-end tests.</p>
+          <ul class="tag-row tag-row-dim"><li>Socket.io</li><li>Vitest</li><li>Playwright</li><li>Docker</li></ul>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
 
-    // 7. Architecture Modal
-    function openCaseStudy() {
-      const modal = document.getElementById('case-modal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-    }
-    function closeCaseStudy() {
-      const modal = document.getElementById('case-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-    }
 
-    // 8. Command Palette (⌘K / Ctrl+K)
-    const paletteItems = [
-      { label: 'Go to Work (Taskly)', action: () => location.hash = '#work' },
-      { label: 'Go to Stack', action: () => location.hash = '#stack' },
-      { label: 'Go to Process', action: () => location.hash = '#workflow' },
-      { label: 'Go to About', action: () => location.hash = '#about' },
-      { label: 'Go to Contact', action: () => location.hash = '#contact' },
-      { label: 'Copy Email (salehmuammr30@gmail.com)', action: () => copyEmail() },
-      { label: 'Open Taskly on GitHub', action: () => window.open('https://github.com/salehmuamar/taskly', '_blank') },
-      { label: 'Watch Taskly Demo (YouTube)', action: () => window.open('https://www.youtube.com/watch?v=WTpwOrH1K-0', '_blank') },
-    ];
+  <!-- ══════════════ ABOUT ══════════════ -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <div class="about-copy" data-reveal>
+        <p class="eyebrow"><span class="idx">04</span> About</p>
+        <h2 class="section-title" id="aboutTitle">Typed end to end,<br />real-time by default.</h2>
+        <p class="about-lead">
+          I'm Saleh Hisham Khalil Muamar — a Computer Science student at Jerash Private University
+          in Amman (GPA 80%, Very Good). I build full-stack web apps with Next.js, React,
+          TypeScript and Prisma, and I care about the parts users never see: the schema,
+          the validation, and the auth checks.
+        </p>
+        <p class="about-text">
+          I'm looking for a junior web / full-stack role where I can grow inside a professional
+          team. I learn fast, adapt quickly, and back it up with real builds — Taskly is a
+          full task platform with real-time collaboration, four views, and a public repository.
+        </p>
+        <div class="about-links">
+          <a href="mailto:salehmuammr30@gmail.com" class="link-arrow">salehmuammr30@gmail.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="tel:+962780416659" class="link-arrow">+962 78 041 6659 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="assets/cv/Saleh_Muamar_Developer.docx" download class="link-arrow">Download CV <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></svg></a>
+        </div>
+      </div>
 
-    function openPalette() {
-      const p = document.getElementById('palette');
-      p.classList.remove('hidden');
-      p.classList.add('flex');
-      const input = document.getElementById('palette-input');
-      input.value = '';
-      filterPalette('');
-      setTimeout(() => input.focus(), 20);
-    }
-    function closePalette() {
-      const p = document.getElementById('palette');
-      p.classList.add('hidden');
-      p.classList.remove('flex');
-    }
-    function filterPalette(q) {
-      const list = document.getElementById('palette-list');
-      const matches = paletteItems.filter(i => i.label.toLowerCase().includes(q.toLowerCase()));
-      list.innerHTML = '';
-      matches.forEach(item => {
-        const btn = document.createElement('button');
-        btn.className = 'w-full text-left px-3 py-2 rounded-lg text-zinc-300 hover:text-white hover:bg-white/[0.07] transition';
-        btn.textContent = item.label;
-        btn.onclick = () => { item.action(); closePalette(); };
-        list.appendChild(btn);
-      });
-    }
+      <div class="about-side" data-reveal style="--d:100ms">
+        <div class="avatar-card">
+          <div class="avatar" aria-hidden="true"><span>SM</span></div>
+          <div class="avatar-meta">
+            <p class="mono">Saleh H. Muamar</p>
+            <p>CS Student · Full-Stack Dev<br />Amman, Jordan · +962 78 041 6659</p>
+            <p class="live-time mono" id="localTime">— UTC</p>
+          </div>
+        </div>
 
-    document.addEventListener('keydown', e => {
-      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
-        e.preventDefault();
-        const p = document.getElementById('palette');
-        p.classList.contains('hidden') ? openPalette() : closePalette();
-      } else if (e.key === 'Escape') {
-        closePalette();
-        closeLightbox();
-        closeCaseStudy();
-      }
-    });
+        <ul class="principles">
+          <li><span class="p-ico" aria-hidden="true">01</span><div><h3>B.Sc. Computer Science</h3><p>Jerash Private University — GPA 80% (Very Good), Feb 2023 – present.</p></div></li>
+          <li><span class="p-ico" aria-hidden="true">02</span><div><h3>Hands-on builder</h3><p>Full-stack apps with Next.js, TypeScript, Prisma and REST APIs.</p></div></li>
+          <li><span class="p-ico" aria-hidden="true">03</span><div><h3>Certified foundations</h3><p>TCM Practical Help Desk, Cisco Networking Basics, NCSC Cyber Warriors (Jordan).</p></div></li>
+          <li><span class="p-ico" aria-hidden="true">04</span><div><h3>Fast learner</h3><p>Adaptable, problem-solver, committed to growing in software engineering.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-    // 9. Top RGB Scroll Progress Bar
-    window.addEventListener('scroll', () => {
-      const h = document.documentElement;
-      const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight || 1)) * 100;
-      const bar = document.getElementById('scroll-progress');
-      if (bar) bar.style.width = `${pct}%`;
-    }, { passive: true });
+  <!-- ══════════════ CONTACT ══════════════ -->
+  <section class="section contact" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="contact-panel" data-reveal>
+        <div class="contact-glow" aria-hidden="true"></div>
+        <p class="eyebrow"><span class="idx">05</span> Contact</p>
+        <h2 class="contact-title" id="contactTitle">
+          Have something that<br />needs to actually work?
+        </h2>
+        <p class="contact-sub">
+          I'm looking for a junior web / full-stack role in Amman or remote.
+          Email, WhatsApp or LinkedIn — and the code is public on GitHub.
+        </p>
 
-    // 10. Slow-Moving RGB Floating Particles Canvas
-    (function initParticles() {
-      const canvas = document.getElementById('bg-particles');
-      if (!canvas || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      const ctx = canvas.getContext('2d');
-      const colors = ['99,102,241', '20,184,166', '56,189,248', '236,72,153', '139,92,246'];
-      let w, h, dots;
+        <div class="contact-actions">
+          <a class="btn btn-primary btn-lg" href="mailto:salehmuammr30@gmail.com?subject=Hello%20Saleh">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+            Email me
+          </a>
+          <a class="btn btn-ghost btn-lg" href="tel:+962780416659">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.17 12.8 19.8 19.8 0 0 1 1.11 4.14 2 2 0 0 1 3.09 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17Z"/></svg>
+            Call me
+          </a>
+        </div>
 
-      function resize() {
-        w = canvas.width = window.innerWidth;
-        h = canvas.height = window.innerHeight;
-        const count = Math.min(36, Math.max(16, Math.floor(w / 42)));
-        dots = Array.from({ length: count }, () => ({
-          x: Math.random() * w,
-          y: Math.random() * h,
-          r: Math.random() * 1.8 + 0.8,
-          vx: (Math.random() - 0.5) * 0.28,
-          vy: (Math.random() - 0.5) * 0.28,
-          c: colors[Math.floor(Math.random() * colors.length)],
-          a: Math.random() * 0.45 + 0.2
-        }));
-      }
-      resize();
-      window.addEventListener('resize', resize, { passive: true });
+        <div class="contact-grid">
+          <a class="c-card" href="mailto:salehmuammr30@gmail.com">
+            <span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></span>
+            <span class="c-label">Email<em>salehmuammr30@gmail.com</em></span>
+            <svg class="c-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <a class="c-card" href="https://wa.me/962780416659" target="_blank" rel="noopener noreferrer">
+            <span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 15.5a2 2 0 0 1-2 2H8l-5 3V5.5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z"/><path d="M7 9h10M7 12.5h6"/></svg></span>
+            <span class="c-label">WhatsApp<em>+962 78 041 6659</em></span>
+            <svg class="c-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <a class="c-card" href="https://www.linkedin.com/in/saleh-muamar" target="_blank" rel="noopener noreferrer">
+            <span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7.2v.1M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></span>
+            <span class="c-label">LinkedIn<em>in/saleh-muamar</em></span>
+            <svg class="c-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <a class="c-card" href="https://github.com/salehmuamar" target="_blank" rel="noopener noreferrer">
+            <span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></span>
+            <span class="c-label">GitHub<em>github.com/salehmuamar</em></span>
+            <svg class="c-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
 
-      function tick() {
-        ctx.clearRect(0, 0, w, h);
-        for (const d of dots) {
-          d.x += d.vx;
-          d.y += d.vy;
-          if (d.x < 0) d.x = w;
-          if (d.x > w) d.x = 0;
-          if (d.y < 0) d.y = h;
-          if (d.y > h) d.y = 0;
-          ctx.beginPath();
-          ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(${d.c}, ${d.a})`;
-          ctx.fill();
-        }
-        requestAnimationFrame(tick);
-      }
-      tick();
-    })();
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-line">Designed and built by hand — no template, no page builder.</p>
+    <div class="footer-meta">
+      <p class="mono">© <span id="year">2026</span> Saleh Muamar</p>
+      <a href="#top" class="to-top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
 
-    // 11. GSAP + ScrollTrigger & VanillaTilt Initialization
-    window.addEventListener('DOMContentLoaded', () => {
-      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduced) return;
+<!-- ══════════════ COMMAND PALETTE ══════════════ -->
+<div class="palette" id="palette" role="dialog" aria-modal="true" aria-labelledby="paletteLabel" hidden>
+  <div class="palette-scrim" data-close-palette></div>
+  <div class="palette-box" role="document">
+    <span id="paletteLabel" class="sr-only">Command palette</span>
+    <div class="palette-search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+      <input type="text" id="paletteInput" placeholder="Jump to a section, copy email…" autocomplete="off" aria-controls="paletteList" aria-activedescendant="" />
+      <kbd>esc</kbd>
+    </div>
+    <ul class="palette-list" id="paletteList" role="listbox" aria-label="Commands"></ul>
+    <div class="palette-foot">
+      <span><kbd>↑</kbd><kbd>↓</kbd> navigate</span>
+      <span><kbd>↵</kbd> select</span>
+      <span><kbd>esc</kbd> close</span>
+    </div>
+  </div>
+</div>
 
-      if (window.VanillaTilt) {
-        VanillaTilt.init(document.querySelectorAll('.tilt-card'));
-      }
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-      if (window.gsap && window.ScrollTrigger) {
-        gsap.registerPlugin(ScrollTrigger);
-        gsap.from('.hero-stagger > *', {
-          y: 20,
-          opacity: 0,
-          duration: 0.75,
-          stagger: 0.08,
-          ease: 'power3.out',
-          clearProps: 'transform,opacity'
-        });
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged screenshot">
+  <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close enlarged screenshot">×</button>
+  <img id="lightboxImg" alt="" />
+</div>
 
-        document.querySelectorAll('main section:not(:first-child)').forEach(sec => {
-          const cards = sec.querySelectorAll('.bento-card');
-          if (!cards.length) return;
-          gsap.from(cards, {
-            scrollTrigger: { trigger: sec, start: 'top 82%', once: true },
-            y: 24,
-            opacity: 0,
-            duration: 0.65,
-            stagger: 0.08,
-            ease: 'power2.out',
-            clearProps: 'transform,opacity'
-          });
-        });
-      }
-    });
-  </script>
+<script src="assets/js/main.js?v=10" defer></script>
 </body>
 </html>
