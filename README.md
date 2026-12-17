@@ -66,7 +66,8 @@ Everything is plain HTML — search for the text and replace it.
 | Phone | `+962 78 041 6659` (`tel:+962780416659`) |
 | WhatsApp | `https://wa.me/962780416659` |
 | LinkedIn | `https://www.linkedin.com/in/saleh-muamar` |
-| Taskly demo | `https://www.youtube.com/watch?v=WTpwOrH1K-0` |
+| Taskly live demo | `https://taskly-p5h4.onrender.com` (sign in: `demo@example.com` / `Demo123!`) |
+| Taskly demo video | `https://www.youtube.com/watch?v=WTpwOrH1K-0` |
 | GitHub | `https://github.com/salehmuamar` |
 | Project | `<article class="proj proj-featured">` — screenshots live in `.shot-frame`, switcher buttons carry `data-shot="0|1|2"` |
 | Screenshots | `assets/img/taskly-dashboard.jpg` (1200×542), `taskly-board.jpg` (1000×442), `taskly-calendar.jpg` (1000×440); `assets/img/og-image.png` for social shares |
