@@ -24,8 +24,8 @@ Portfolio/
 ├─ assets/
 │  ├─ css/style.css        # tokens + layout + components (~1 file, documented sections)
 │  ├─ js/main.js           # progressive enhancements only
-│  ├─ cv/                  # downloadable CV (DOCX from the original)
-│  └─ img/                 # Taskly screenshots + og-image.png
+│  ├─ cv/                  # Saleh_Muamar_CV.docx (updated with the live Taskly link)
+│  └─ img/                 # og-image.png + unused reference screenshots
 └─ README.md
 ```
 
@@ -34,7 +34,7 @@ Portfolio/
 | Section | Content |
 |---|---|
 | Hero | Saleh Hisham Khalil Muamar, "Open to junior roles · Amman, Jordan", authenticated `server.ts` Socket.io snippet, stats (GPA 80%, 4 task views, 3 certifications) |
-| Work | **Taskly** case study with real screenshots (dashboard / Kanban / calendar, click to enlarge) + source link |
+| Work | **Taskly** case study with the live app embedded as an interactive demo (login inside the page) + source/video links |
 | Stack | Next.js, React, TypeScript, Prisma/PostgreSQL, Socket.io, REST APIs, Docker/Node.js, C++/C# |
 | Process | Schema first → typed contracts → live, then tested |
 | About | CS student @ Jerash Private University (GPA 80%, Very Good, Feb 2023 – present), certs (TCM Help Desk, Cisco Networking Basics, NCSC Cyber Warriors), downloadable CV |
@@ -47,11 +47,11 @@ Portfolio/
 | Hero | aurora blobs + perspective grid, animated gradient name, rotating role, code panel with 3D tilt, floating chips |
 | Navigation | sticky blurred header, scroll progress bar, sliding active-section pill, full-screen mobile menu |
 | Command palette | `Ctrl/⌘ + K` or `/` — filter, arrow-key navigation, focus trap, `Esc` to close |
-| Work | full-width case study with a screenshot switcher, click-to-enlarge lightbox and CSS capability cards |
-| Stack | mixed-width bento grid with CSS-only graphics |
+| Work | full-width case study with a live Taskly iframe, copy-login helper and CSS capability cards |
+| Stack | mixed-width bento grid with CSS-only graphics; the skills marquee uses an inline SVG logo sprite |
 | Extras | pointer spotlight, magnetic buttons, scroll reveals, counters, live Amman clock, copy-email toast |
 | A11y | skip link, real focus rings, `aria-pressed`/`aria-expanded`/`aria-activedescendant`, inert background for modals, `prefers-reduced-motion`, AA contrast |
-| Perf | no framework, no icon font, three optimized JPEGs, `font-display: swap` |
+| Perf | no framework, no icon font, inline SVG sprite, `font-display: swap`; the demo iframe is `loading="lazy"` |
 
 ---
 
@@ -69,14 +69,20 @@ Everything is plain HTML — search for the text and replace it.
 | Taskly live demo | `https://taskly-p5h4.onrender.com` (sign in: `demo@example.com` / `Demo123!`) |
 | Taskly demo video | `https://www.youtube.com/watch?v=WTpwOrH1K-0` |
 | GitHub | `https://github.com/salehmuamar` |
-| Project | `<article class="proj proj-featured">` — screenshots live in `.shot-frame`, switcher buttons carry `data-shot="0|1|2"` |
-| Screenshots | `assets/img/taskly-dashboard.jpg` (1200×542), `taskly-board.jpg` (1000×442), `taskly-calendar.jpg` (1000×440); `assets/img/og-image.png` for social shares |
+| Project | `<article class="proj proj-featured">` — the live demo is `<iframe id="tasklyFrame">`; credentials are shown in `.live-tools` |
+| CV | `assets/cv/Saleh_Muamar_CV.docx` — linked from the header icon, hero button, About section and command palette |
+| Screenshots | `assets/img/og-image.png` for social shares; older Taskly screenshots remain in `assets/img/` as reference only |
 | Capability cards | `.work-facets` — copy a `.facet` block to add one |
 | Process steps | `<ol class="timeline">` items |
 | Principles / about | `.about-copy` and `.principles` |
-| Tech marquee | `.marquee-track` — the list is duplicated on purpose for the seamless loop; keep both halves identical |
+| Tech marquee | `.marquee-track` — `<svg class="skill-logo"><use href="#sk-…"/></svg>` marks come from the sprite near `<body>`; the list is duplicated for the seamless loop, keep both halves identical |
 
 Then in `assets/js/main.js`, update the `commands` array (email, project and social URLs used by the palette).
+
+> The embedded demo only renders if Taskly allows this origin in its CSP
+> (`frame-ancestors 'self' https://salehmuamar.github.io`) and uses
+> `SameSite=None; Secure` auth cookies for the cross-site iframe. Both are set
+> in `salehmuamar/taskly` (`src/middleware.ts` and `src/shared/lib/auth.ts`).
 
 ### Design tokens
 

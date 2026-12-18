@@ -177,59 +177,11 @@
   }
 
   /* ---------------------------------------------------------
-     8. Project screenshot switcher
+     8. Live demo helper — copy the demo credentials
   --------------------------------------------------------- */
-  const shotBtns = $$('[data-shot]');
-  const shots = $$('.shot-frame img');
-
-  shotBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const i = Number(btn.dataset.shot);
-      shotBtns.forEach(b => {
-        const active = b === btn;
-        b.classList.toggle('is-active', active);
-        b.setAttribute('aria-pressed', String(active));
-      });
-      shots.forEach((img, idx) => img.classList.toggle('is-active', idx === i));
-    });
-  });
-
-  /* ---------------------------------------------------------
-      8b. Screenshot lightbox
-  --------------------------------------------------------- */
-  const lightbox = $('#lightbox');
-  const lightboxImg = $('#lightboxImg');
-  const lightboxClose = $('#lightboxClose');
-  let lightboxLast = null;
-
-  function openLightbox(img) {
-    if (!lightbox || !img) return;
-    lightboxLast = document.activeElement;
-    lightboxImg.src = img.currentSrc || img.src;
-    lightboxImg.alt = img.alt || 'Taskly screenshot';
-    lightbox.hidden = false;
-    document.body.style.overflow = 'hidden';
-    lightboxClose?.focus({ preventScroll: true });
-  }
-
-  function closeLightbox() {
-    if (!lightbox || lightbox.hidden) return;
-    lightbox.hidden = true;
-    lightboxImg.removeAttribute('src');
-    document.body.style.overflow = '';
-    if (lightboxLast && typeof lightboxLast.focus === 'function') {
-      lightboxLast.focus({ preventScroll: true });
-    }
-  }
-
-  $('.shot-frame')?.addEventListener('click', (e) => {
-    const img = e.target.closest('img');
-    if (img) openLightbox(img);
-  });
-  lightbox?.addEventListener('click', (e) => {
-    if (e.target === lightbox || e.target === lightboxImg || e.target === lightboxClose) {
-      closeLightbox();
-    }
+  $('#copyDemo')?.addEventListener('click', async () => {
+    const ok = await copyText('demo@example.com / Demo123!');
+    showToast(ok ? 'Demo login copied — paste it into the live app.' : 'Demo login: demo@example.com / Demo123!');
   });
 
   /* ---------------------------------------------------------
@@ -346,8 +298,8 @@
     { label: 'Taskly — source code', hint: 'GitHub ↗', icon: ICONS.external, run: () => window.open('https://github.com/salehmuamar/taskly', '_blank', 'noopener') },
     { label: 'Download CV',       hint: 'DOCX ↓', icon: ICONS.copy, run: () => {
         const a = document.createElement('a');
-        a.href = 'assets/cv/Saleh_Muamar_Developer.docx';
-        a.download = 'Saleh_Muamar_Developer.docx';
+        a.href = 'assets/cv/Saleh_Muamar_CV.docx';
+        a.download = 'Saleh_Muamar_CV.docx';
         a.click();
       } },
     { label: 'GitHub profile',    hint: 'opens ↗', icon: ICONS.external, run: () => window.open('https://github.com/salehmuamar', '_blank', 'noopener') }
@@ -462,7 +414,6 @@
     if (e.key === 'Escape') {
       closePalette();
       closeMenu();
-      closeLightbox();
     }
     // keep focus inside the palette
     if (e.key === 'Tab' && paletteOpen()) {

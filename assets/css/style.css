@@ -589,7 +589,10 @@ p { text-wrap: pretty; }
   animation: marquee 38s linear infinite;
 }
 .marquee:hover .marquee-track { animation-play-state: paused; }
+.svg-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.skill-logo { width: 1.1rem; height: 1.1rem; flex: none; }
 .marquee-track span {
+  display: inline-flex; align-items: center; gap: .45rem;
   font-family: var(--font-display); font-size: .95rem; font-weight: 500;
   letter-spacing: -.01em; color: var(--text-2); white-space: nowrap;
 }
@@ -679,24 +682,32 @@ p { text-wrap: pretty; }
 }
 .media-shot::after { display: none; }
 
-.shot-frame {
-  position: relative; width: 100%; aspect-ratio: 2.05 / 1;
-  border-radius: 10px; overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, .1);
+/* ── Live, interactive Taskly demo embedded in the case study ── */
+.live-window {
+  width: 100%; border-radius: 10px; overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .12);
   background: #07090F;
   box-shadow: 0 22px 44px -26px rgba(0, 0, 0, .95), 0 0 0 1px rgba(0, 0, 0, .4);
   transition: transform .6s var(--ease);
 }
-.proj:hover .shot-frame { transform: translateY(-3px); }
-.shot-frame img {
-  position: absolute; inset: 0; width: 100%; height: 100%;
-  object-fit: cover; object-position: top center;
-  opacity: 0; transition: opacity .5s var(--ease);
-  cursor: zoom-in;
+.proj:hover .live-window { transform: translateY(-3px); }
+.live-bar {
+  display: flex; align-items: center; gap: .7rem;
+  padding: .5rem .75rem; background: #111522;
+  border-bottom: 1px solid rgba(255, 255, 255, .08);
 }
-.shot-frame img.is-active { opacity: 1; }
+.live-bar .dots { display: flex; gap: .32rem; }
+.live-bar .dots i { width: 7px; height: 7px; border-radius: 50%; background: #2a3048; }
+.live-bar .dots i:first-child { background: #ff6b6b; }
+.live-bar .dots i:nth-child(2) { background: #f7c948; }
+.live-bar .dots i:last-child { background: #34d399; }
+.live-url { color: var(--muted); font-size: .68rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.live-state { margin-inline-start: auto; display: inline-flex; align-items: center; gap: .35rem; color: var(--cyan); font-size: .65rem; letter-spacing: .08em; }
+.live-frame { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #07090F; }
+.live-tools { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .55rem; font-size: .72rem; color: var(--muted); }
+.live-tools b { color: var(--text); font-weight: 600; }
+.live-tools .shot-btn { text-decoration: none; display: inline-flex; align-items: center; }
 
-.shot-nav { display: flex; justify-content: center; flex-wrap: wrap; gap: .3rem; }
 .shot-btn {
   min-height: 34px; padding: .45rem .75rem; border-radius: 999px;
   border: 1px solid var(--line); background: rgba(255, 255, 255, .03);
@@ -704,11 +715,7 @@ p { text-wrap: pretty; }
   text-transform: uppercase; color: var(--dim);
   transition: color .25s, background .25s, border-color .25s;
 }
-.shot-btn:hover { color: var(--text); border-color: var(--line-strong); }
-.shot-btn.is-active {
-  color: #06070D; background: var(--cyan); border-color: transparent;
-  box-shadow: 0 6px 18px -8px rgba(45, 226, 230, .8);
-}
+.shot-btn:hover { color: var(--text); border-color: var(--line-strong); background: rgba(45, 226, 230, .08); }
 
 /* ── Inside the case study: capability cards ── */
 .work-facets {
@@ -794,6 +801,8 @@ p { text-wrap: pretty; }
 
 @media (max-width: 470px) {
   .media-shot { min-height: 0; padding: .9rem .9rem .8rem; }
+  .live-frame { aspect-ratio: 4 / 3; }
+  .live-tools { gap: .4rem; }
   .shot-btn { font-size: .68rem; padding: .4rem .65rem; min-height: 36px; }
 }
 
@@ -1121,28 +1130,6 @@ p { text-wrap: pretty; }
   background: var(--lime); box-shadow: 0 0 8px var(--lime);
   vertical-align: middle;
 }
-
-/* ---------- Lightbox ---------- */
-.lightbox {
-  position: fixed; inset: 0; z-index: 200;
-  display: grid; place-items: center;
-  padding: 2rem; background: rgba(3, 4, 9, .94);
-  backdrop-filter: blur(6px);
-}
-.lightbox[hidden] { display: none; }
-.lightbox img {
-  max-width: 100%; max-height: 86vh; object-fit: contain;
-  border: 1px solid var(--line-strong); border-radius: 12px;
-  box-shadow: 0 30px 90px rgba(0, 0, 0, .75);
-  cursor: zoom-out;
-}
-.lightbox-close {
-  position: absolute; top: 1.1rem; right: 1.4rem;
-  width: 42px; height: 42px; border-radius: 50%;
-  border: 1px solid var(--line-strong); background: rgba(255,255,255,.05);
-  color: var(--text); font-size: 1.5rem; line-height: 1; cursor: pointer;
-}
-.lightbox-close:hover { border-color: var(--cyan); color: var(--cyan); }
 
 /* ---------- 16. Responsive ---------- */
 @media (min-width: 900px) {
